@@ -1,0 +1,34 @@
+# LickingCountyConcretePumping.com
+
+> Independent referral service for concrete pumping quotes in Licking County, Ohio (Newark, Heath, Granville, Johnstown, Pataskala, Hebron, Etna, Buckeye Lake and the Licking County side of New Albany). The site is NOT a contractor and does not own pumps; each quote request is passed to one independent local concrete pumping contractor.
+
+Key facts (each sourced on the linked page):
+- Two main pump types: truck-mounted boom pumps (folding arm, sized by approximate vertical reach in meters; e.g. Schwing S 47 SX III lists 46.10 m vertical reach) and trailer line pumps (hose on the ground, for tight access and smaller pours).
+- Typical pricing structure: hourly rate with a three- or four-hour minimum, plus per-cubic-yard, travel and washout charges. A 2026 national guide lists line pumps at $150-$250/hour and boom pumps at $200-$300/hour; one unnamed Ohio rate card lists $145-$205/hour for 28-46 m booms plus $2.50-$3.00 per yard. No Licking County rate sheet was found.
+- Frost depth: Franklin County and the City of Columbus list 32 inches; Licking County's figure was not found, so confirm with the Licking County Building Code Department.
+- Cold weather (City of Columbus definition): more than 3 consecutive days averaging 40 F or less; no placement on frozen ground; protect concrete from freezing for at least 5 days.
+- Local demand: Intel Ohio One (nearly 1,000 acres in Licking County; Mod 1 construction completion planned for 2030), Cologix's planned $7 billion, 154-acre campus in Johnstown, and $6.2 billion of AWS data center investment in Licking County from 2015 to 2024.
+
+## Services
+- [Boom pump rental](https://lickingcountyconcretepumping.com/boom-pump-rental.html): sizes, reach, setup needs
+- [Line pump rental](https://lickingcountyconcretepumping.com/line-pump-rental.html): tight-access pours, line vs boom comparison
+- [Commercial and industrial pours](https://lickingcountyconcretepumping.com/commercial-concrete-pumping.html): data centers, warehouses, fabs
+- [Residential pours](https://lickingcountyconcretepumping.com/residential-concrete-pumping.html): basements, footers, driveways, patios
+
+## Guides
+- [Concrete pumping cost in Licking County / Central Ohio](https://lickingcountyconcretepumping.com/concrete-pumping-cost.html): sourced rates and cost drivers
+- [Concrete calculator](https://lickingcountyconcretepumping.com/concrete-calculator.html): cubic yards, bags and truck loads for slabs, footings, walls, columns and stairs
+- [Pump finder](https://lickingcountyconcretepumping.com/pump-finder.html): six-question boom vs line pump guide
+- [FAQ](https://lickingcountyconcretepumping.com/faq.html): minimums, reach, winter pours, scheduling, site prep
+
+## Locations
+- [Concrete pumping in Newark, OH](https://lickingcountyconcretepumping.com/concrete-pumping-newark-oh.html)
+- [Concrete pumping in Heath, OH](https://lickingcountyconcretepumping.com/concrete-pumping-heath-oh.html)
+- [Concrete pumping in Johnstown, OH](https://lickingcountyconcretepumping.com/concrete-pumping-johnstown-oh.html)
+- [Concrete pumping in Pataskala, OH](https://lickingcountyconcretepumping.com/concrete-pumping-pataskala-oh.html)
+- [Concrete pumping in Granville, OH](https://lickingcountyconcretepumping.com/concrete-pumping-granville-oh.html)
+
+## About
+- [How this site works / disclosure](https://lickingcountyconcretepumping.com/about.html)
+- [Privacy](https://lickingcountyconcretepumping.com/privacy.html)
+- [Get a quote](https://lickingcountyconcretepumping.com/#quote)
