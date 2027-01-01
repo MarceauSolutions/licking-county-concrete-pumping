@@ -9,11 +9,11 @@
  *   Format example: "+17405550100" (digits only after +1). Shown as (740) 555-0100.
  * GA4_ID: Google Analytics 4 measurement ID, e.g. "G-XXXXXXXXXX". Empty = not loaded.
  * CLARITY_ID: Microsoft Clarity project ID, e.g. "abcd1234ef". Empty = not loaded.
- *   Before setting either analytics ID, update privacy.html (it currently says the
- *   site uses no analytics).
+ *   Both load only on the live domain, so local tests are not counted as visits.
+ *   privacy.html (built by build.py) describes GA4; update it before setting CLARITY_ID.
  */
 var TRACKING_PHONE = "";
-var GA4_ID = "";
+var GA4_ID = "G-TKET8NQ8BZ";
 var CLARITY_ID = "";
 
 (function () {
@@ -28,14 +28,15 @@ var CLARITY_ID = "";
     s.async = true; s.src = src;
     document.head.appendChild(s);
   }
-  if (GA4_ID) {
+  var live = /^(www\.)?lickingcountyconcretepumping\.com$/.test(location.hostname);
+  if (live && GA4_ID) {
     window.dataLayer = window.dataLayer || [];
     window.gtag = function () { window.dataLayer.push(arguments); };
     window.gtag("js", new Date());
     window.gtag("config", GA4_ID);
     loadScript("https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(GA4_ID));
   }
-  if (CLARITY_ID) {
+  if (live && CLARITY_ID) {
     window.clarity = window.clarity || function () { (window.clarity.q = window.clarity.q || []).push(arguments); };
     loadScript("https://www.clarity.ms/tag/" + encodeURIComponent(CLARITY_ID));
   }
